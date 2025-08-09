@@ -1,6 +1,5 @@
 package org.codris.common;
 
-
 import net.minestom.server.MinecraftServer;
 import net.minestom.server.coordinate.Pos;
 import net.minestom.server.event.GlobalEventHandler;

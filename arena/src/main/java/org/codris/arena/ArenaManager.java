@@ -5,7 +5,7 @@ import net.minestom.server.coordinate.Pos;
 import org.codris.common.Worlds;
 import org.codris.generic.GameManager;
 import org.codris.generic.ScoreboardHandler;
-import org.codris.generic.TeamColor;
+import org.codris.common.TeamColor;
 
 import java.util.*;
 

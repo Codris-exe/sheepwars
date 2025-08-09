@@ -1,7 +1,6 @@
 package org.codris.common;
 
 import net.minestom.server.entity.Player;
-import org.codris.generic.TeamColor;
 
 import java.util.UUID;
 

@@ -1,26 +1,17 @@
 plugins {
     id("java")
-    id("application")
 }
 
 group = "org.codris"
 version = "1.0-SNAPSHOT"
-
-project(":common") {
-    apply(plugin = "application")
-    application {
-        mainClass.set("org.codris.common.Worlds")
-    }
-}
 
 repositories {
     mavenCentral()
 }
 
 dependencies {
-    implementation("net.minestom:minestom:2025.07.30-1.21.8")
-}
 
-tasks.test {
-    useJUnitPlatform()
+    implementation("net.minestom:minestom-snapshots:1_21_4-7599413490") {
+        isChanging = true
+    }
 }

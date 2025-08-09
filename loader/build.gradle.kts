@@ -6,21 +6,20 @@ plugins {
 group = "org.codris"
 version = "1.0-SNAPSHOT"
 
-project(":loader") {
-    apply(plugin = "application")
-    application {
-        mainClass.set("org.codris.loader.LoaderMain")
-    }
-}
-
 repositories {
     mavenCentral()
 }
 
 dependencies {
-    implementation("net.minestom:minestom:2025.07.30-1.21.8")
+    implementation(project(":common"))
+    implementation(project(":generic"))
+    implementation("org.slf4j:slf4j-api:2.1.0-alpha1")
+
+    implementation("net.minestom:minestom-snapshots:1_21_4-7599413490") {
+        isChanging = true
+    }
 }
 
-tasks.test {
-    useJUnitPlatform()
+application {
+    mainClass.set("org.codris.loader.LoaderMain")
 }
